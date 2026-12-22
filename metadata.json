@@ -1,0 +1,6 @@
+{
+  "name": "شواية مذاق (Mazaq Grill)",
+  "description": "قائمة الطعام والطلب السريع عبر واتساب لمطعم شواية مذاق في حي الأميرية الأم، القضارف، السودان — أفخم المشويات على الفحم والمندي الأصيل.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
